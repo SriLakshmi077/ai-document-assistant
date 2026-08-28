@@ -1,0 +1,39 @@
+================================================================================
+INNOVATION HACKS AI INTERNSHIP 2026 — PROGRAM HANDBOOK
+WEEK 02: RETRIEVAL-AUGMENTED GENERATION (RAG) & DOCUMENT ASSISTANT
+================================================================================
+
+1. PROGRAM OVERVIEW & OBJECTIVE
+The Innovation Hacks AI Internship 2026 is an intensive project-driven training initiative.
+Week 02 focuses on Retrieval-Augmented Generation (RAG) systems.
+The primary objective of Week 02 is to build an end-to-end AI Document & Knowledge Assistant
+capable of accurately extracting text from custom documents (PDF, DOCX, TXT, MD), chunking the text,
+generating embeddings, performing vector similarity search, and generating context-grounded answers
+with precise source citations.
+
+2. CORE REQUIREMENTS
+All interns must fulfill the following technical requirements for Week 02:
+- Document Upload & Ingestion: Support multi-format file uploads including PDF, Word DOCX, and plain text/Markdown.
+- Text Extraction & Metadata: Extract raw text while retaining source provenance such as filename and page numbers.
+- Text Chunking: Implement recursive character chunking with configurable chunk sizes (e.g., 500 characters) and overlap (e.g., 100 characters) to preserve contextual boundaries.
+- Vector Embeddings: Compute dense vector embeddings for each chunk using models such as Sentence Transformers (all-MiniLM-L6-v2), Google Gemini embeddings, or OpenAI embeddings.
+- Vector Store & Retrieval: Implement similarity search (using FAISS, ChromaDB, or high-performance cosine similarity) to retrieve the top-K most relevant chunks based on user query similarity.
+- Grounded LLM Generation: Pass retrieved chunks into a modern LLM (Google Gemini, OpenAI GPT, or local models) using a strict grounding prompt that prevents external hallucinations.
+- Source Citations: For every generated answer, output structured citations that specify the document name, page number, relevance score, and excerpt snippet.
+- Hallucination Guardrails: When a user query cannot be answered by the uploaded documents, the system must recognize low similarity confidence and gracefully state that the knowledge base does not contain the answer.
+- API & User Interface: Provide a clean REST API (FastAPI) and an interactive web interface (Streamlit or React).
+- Code Quality & Security: API keys must never be hardcoded; utilize .env files. Include error handling for empty/corrupted files and write modular tests.
+
+3. EVALUATION RUBRIC & SCORING
+Submissions are evaluated on a 100-point scale:
+- RAG Pipeline Functionality (30 points): Ingestion, chunking, embedding generation, vector search, and answer generation.
+- Grounding & Guardrails (20 points): Effective handling of out-of-domain questions and avoidance of hallucinated facts.
+- Source Citation Accuracy (15 points): Accurate display of filenames, page numbers, and similarity metrics.
+- Architecture & Code Quality (15 points): Modular separation of concerns, error handling, and unit test coverage.
+- UI/UX & Interactivity (10 points): Clean interface, document manager, latency metrics, and chunk visualizer.
+- Documentation & README (10 points): Comprehensive setup guide, architecture diagram, sample queries, and clear explanations.
+
+4. BEST PRACTICES FOR CHUNKING & RETRIEVAL
+- Choose chunk sizes between 400 to 800 characters with 10% to 20% overlap for general prose.
+- Normalize embedding vectors before computing cosine similarity to accelerate dot-product search.
+- Implement similarity thresholds (e.g. 0.30 - 0.40) to filter out irrelevant background noise before prompting the LLM.

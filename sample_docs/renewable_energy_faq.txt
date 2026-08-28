@@ -1,0 +1,18 @@
+================================================================================
+RENEWABLE ENERGY & GRID DECARBONIZATION FAQ
+================================================================================
+
+Q1: What is the typical efficiency of commercial solar photovoltaic (PV) panels?
+A: Modern commercial monocrystalline silicon solar PV modules achieve conversion efficiencies between 20% and 24%. Emerging tandem perovskite-silicon cells in laboratory tests have exceeded 33% theoretical and practical efficiency limits.
+
+Q2: What is a capacity factor for wind turbines?
+A: The capacity factor of a wind turbine is the ratio of its actual electricity output over a given period to its theoretical maximum potential output if it operated at full nameplate rating continuously. Modern onshore wind farms typically have capacity factors of 35% to 45%, while offshore wind installations can exceed 50% due to stronger and more consistent maritime wind speeds.
+
+Q3: How do Lithium-Iron-Phosphate (LFP) batteries benefit utility-scale grid storage?
+A: LFP batteries (LiFePO4) have become the leading chemistry for utility-scale battery energy storage systems (BESS). They offer superior thermal stability, lower fire risk, longer cycle life (often exceeding 4,000 to 6,000 full charge-discharge cycles at 80% depth of discharge), and eliminate dependence on costly and ethically constrained minerals like cobalt and nickel.
+
+Q4: What distinguishes Green Hydrogen from Blue and Grey Hydrogen?
+A: Grey hydrogen is produced via steam methane reforming (SMR) of natural gas without carbon capture, releasing substantial CO2 emissions into the atmosphere. Blue hydrogen uses the same SMR process but captures and sequesters 85% to 95% of the associated carbon emissions underground. Green hydrogen is produced via electrolysis of water powered entirely by renewable electricity (wind, solar, hydro), resulting in zero direct greenhouse gas emissions.
+
+Q5: What are the primary grid challenges of high renewable penetration?
+A: The primary challenges include intermittent power generation, duck curve phenomena (steep evening ramping needs), lack of rotational physical grid inertia (traditionally provided by heavy spinning synchronous generators), and the requirement for long-duration energy storage (LDES).
